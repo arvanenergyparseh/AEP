@@ -203,6 +203,61 @@
     }
   </style>
 
+
+  <style id="arvan-premium-palette">
+    :root {
+      --arvan-navy: #111820;
+      --arvan-deep: #0A1016;
+      --arvan-teal: #24483F;
+      --arvan-gold: #B99A62;
+      --arvan-paper: #F2EFE8;
+      --arvan-ivory: #FAF8F2;
+      --arvan-line: #DED7CA;
+      --arvan-copy: #4F5A60;
+    }
+
+    body { background: var(--arvan-paper) !important; color: var(--arvan-navy); }
+    header.sticky { background: rgba(250,248,242,.97) !important; border-color: rgba(17,24,32,.13) !important; }
+    #deskBar, footer { background: var(--arvan-deep) !important; }
+    #deskBar { border-color: rgba(185,154,98,.24) !important; }
+    #deskBar .text-champagne, .text-champagne { color: var(--arvan-gold) !important; }
+    #overview { background: linear-gradient(118deg,#F5F2EB 0%,#EEEAE0 58%,#E6E2D8 100%) !important; }
+    #overview h1, h2.font-editorial, h3.font-editorial { color: var(--arvan-navy) !important; }
+    #overview p { color: #59636A !important; }
+    #global-export-routes { background: #E9E7DF !important; }
+    #globeViz { background: radial-gradient(ellipse at 50% 42%,#304B48 0%,#172A2B 48%,#0A1016 100%) !important; }
+    #routeInfoCard { background: rgba(250,248,242,.96) !important; border-color: rgba(185,154,98,.38) !important; }
+    .luxury-card { background: #FBFAF6 !important; border-color: var(--arvan-line) !important; }
+    .luxury-card:hover { border-color: var(--arvan-gold) !important; }
+    .girih-watermark { background-color: #EEEAE1 !important; }
+    .reserved-frame { background-color: #EAE5DA !important; border-color: rgba(185,154,98,.55) !important; }
+    .persian-divider { background: linear-gradient(90deg,transparent,#D5C5A5 20%,#B99A62 50%,#D5C5A5 80%,transparent) !important; }
+    ::selection { background: rgba(185,154,98,.3); color: var(--arvan-deep); }
+    ::-webkit-scrollbar-track { background: #F2EFE8; }
+    ::-webkit-scrollbar-thumb { background: #C8B995; }
+    ::-webkit-scrollbar-thumb:hover { background: #9C7C48; }
+
+    .bg-teal { background-color: #24483F !important; }
+    .hover\:bg-tealDark:hover { background-color: #19372F !important; }
+    .text-teal { color: #24483F !important; }
+    .border-teal { border-color: #24483F !important; }
+    .bg-champagne { background-color: #B99A62 !important; }
+    .border-champagne { border-color: #B99A62 !important; }
+    .text-ink { color: #111820 !important; }
+    .text-stone { color: #59636A !important; }
+    .border-hairline { border-color: #DED7CA !important; }
+    .bg-alabaster, .bg-silk { background-color: #FAF8F2 !important; }
+    .bg-limestone { background-color: #EEEAE1 !important; }
+    .bg-reserved { background-color: #E8E2D7 !important; }
+
+    button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+      outline: 2px solid #B99A62 !important; outline-offset: 3px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .luxury-card, button, a { transition-duration: .25s; }
+    }
+  </style>
+
 </head>
 <body class="bg-alabaster text-ink selection:bg-champagne/20 selection:text-ink">
 
@@ -1341,7 +1396,8 @@
 
       globeInstance.pointOfView({ lat: 26.5, lng: 56.2, altitude: 0.55 }, 1000);
       globeInstance.controls().enableDamping = true;
-      globeInstance.controls().autoRotate = false;
+      globeInstance.controls().autoRotate = true;
+      globeInstance.controls().autoRotateSpeed = 0.4; // Slow, continuous premium rotation
 
       window.addEventListener('resize', () => {
         if (globeInstance && container) {
