@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Arvan Energy Parseh | آروان انرژی پارسه — Petrochemicals, Fertilizers & Energy</title>
+  <title>Arvan Energy Parseh | آروان انرژی پارسه — International Commodities & Energy Trading</title>
 
   <!-- Google Fonts: Refined Luxury Serif, Clean Modern Sans, Persian, Arabic & Chinese -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -16,7 +16,7 @@
   <!-- Chart.js for Light Editorial Market Intelligence -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 
-  <!-- Globe.gl for Real-Life 3D Satellite Strait of Hormuz & Maritime Routes -->
+  <!-- Globe.gl for Real-Life 3D Satellite Regional Gateway & Maritime Routes -->
   <script src="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
 
   <!-- Font Awesome -->
@@ -152,6 +152,57 @@
     ::-webkit-scrollbar-thumb { background: #D4C8B4; border-radius: 99px; }
     ::-webkit-scrollbar-thumb:hover { background: #B08D57; }
   </style>
+
+  <style id="arvan-institutional-refinement">
+    :root {
+      --arvan-navy: #101F2B;
+      --arvan-deep: #0B1721;
+      --arvan-teal: #176B68;
+      --arvan-gold: #B59662;
+      --arvan-paper: #F7F6F2;
+    }
+    html { scroll-padding-top: 92px; }
+    body { background: var(--arvan-paper); color: #17232D; }
+    ::selection { background: rgba(181,150,98,.24); color: var(--arvan-navy); }
+    header.sticky { background: rgba(255,255,255,.97); border-bottom-color: rgba(16,31,43,.13); box-shadow: 0 5px 24px rgba(11,23,33,.045); }
+    #deskBar { background: var(--arvan-navy); color: rgba(255,255,255,.72); border-color: rgba(255,255,255,.12); }
+    #deskBar strong { color: #fff; }
+    #deskBar .text-champagne { color: #D5BD91; }
+    .girih-watermark { background-color: #F3F2ED; }
+    #overview { background: linear-gradient(115deg,#F6F5F0 0%,#F8F7F3 58%,#ECEDE8 100%); }
+    #overview h1 { max-width: 760px; font-size: clamp(2.7rem,5.4vw,5.15rem); line-height: 1.02; letter-spacing: -.035em; color: var(--arvan-navy); }
+    #overview p { max-width: 690px; font-size: clamp(1rem,1.35vw,1.16rem); line-height: 1.85; color: #53616B; }
+    #overview .rounded-2xl { border-radius: 5px; box-shadow: 0 24px 70px rgba(11,23,33,.12); }
+    .font-editorial { letter-spacing: -.015em; }
+    h2.font-editorial { color: var(--arvan-navy); }
+    .luxury-card, .rounded-2xl.border, .rounded-xl.border { box-shadow: 0 5px 24px rgba(16,31,43,.035); }
+    .luxury-card:hover { box-shadow: 0 18px 42px rgba(16,31,43,.09); }
+    .bg-teal { background-color: var(--arvan-teal) !important; }
+    .hover\:bg-tealDark:hover { background-color: #105653 !important; }
+    .text-teal { color: var(--arvan-teal) !important; }
+    .border-teal { border-color: var(--arvan-teal) !important; }
+    .text-champagne { color: var(--arvan-gold) !important; }
+    .bg-champagne { background-color: var(--arvan-gold) !important; }
+    .border-champagne { border-color: var(--arvan-gold) !important; }
+    #commodities, #tools, #compliance, #insights, #loi-builder { scroll-margin-top: 92px; }
+    #global-export-routes { background: #F0F1ED; }
+    #global-export-routes > div > div:first-child { border-bottom-color: rgba(16,31,43,.12); }
+    #globeViz { background: radial-gradient(circle at 50% 45%,#263C48,#101F2B 72%); }
+    #routeInfoCard, .luxury-card { border-radius: 5px; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--arvan-gold); outline-offset: 3px; }
+    footer { background: var(--arvan-deep) !important; color: rgba(255,255,255,.78); }
+    @media (min-width: 1024px) {
+      #overview .max-w-7xl { padding-top: 6.5rem; padding-bottom: 6.5rem; }
+      section.py-20, section.py-24 { padding-top: 5.75rem; padding-bottom: 5.75rem; }
+    }
+    @media (max-width: 640px) {
+      #overview h1 { font-size: 2.65rem; }
+      #overview .grid.grid-cols-3 { gap: .8rem; }
+      #deskBar { font-size: 10px; }
+    }
+  </style>
+
 </head>
 <body class="bg-alabaster text-ink selection:bg-champagne/20 selection:text-ink">
 
@@ -165,7 +216,7 @@
         <!-- Populated live by JS: Tehran, Dubai, Mumbai, Shanghai, Moscow -->
       </div>
       <div class="hidden md:flex items-center gap-3 text-[10px] uppercase tracking-[0.16em] text-champagne font-medium">
-        <span><i class="fa-solid fa-anchor mr-1"></i>Strait of Hormuz Active</span>
+        <span><i class="fa-solid fa-anchor mr-1"></i>Iranian Export Network</span>
         <span class="text-hairline">|</span>
         <span>SGS · Intertek · BV</span>
       </div>
@@ -193,7 +244,7 @@
       <!-- Desktop Navigation -->
       <nav id="mainNavLinks" class="hidden xl:flex items-center gap-6 text-[13px] font-medium text-stone">
         <a href="#commodities" class="hover:text-teal transition" data-i18n="navCommodities">Commodities</a>
-        <a href="#hormuz-3d" class="hover:text-teal transition" data-i18n="navRoutes">3D Hormuz Routes</a>
+        <a href="#global-export-routes" class="hover:text-teal transition" data-i18n="navRoutes">Global Export Routes</a>
         <a href="#tools" class="hover:text-teal transition" data-i18n="navTools">Trade Tools</a>
         <a href="#compliance" class="hover:text-teal transition" data-i18n="navCompliance">COA & Compliance</a>
         <a href="#insights" class="hover:text-teal transition" data-i18n="navInsights">Market Insights</a>
@@ -241,7 +292,7 @@
     <!-- Mobile Navigation Drawer -->
     <div id="mobileNav" class="hidden xl:hidden bg-silk border-t border-hairline px-5 py-4 space-y-1.5">
       <a href="#commodities" onclick="toggleMobileNav()" class="block px-4 py-2 rounded-xl text-sm text-stone hover:bg-alabaster hover:text-teal" data-i18n="navCommodities">Commodities</a>
-      <a href="#hormuz-3d" onclick="toggleMobileNav()" class="block px-4 py-2 rounded-xl text-sm text-stone hover:bg-alabaster hover:text-teal" data-i18n="navRoutes">3D Hormuz Routes</a>
+      <a href="#global-export-routes" onclick="toggleMobileNav()" class="block px-4 py-2 rounded-xl text-sm text-stone hover:bg-alabaster hover:text-teal" data-i18n="navRoutes">Global Export Routes</a>
       <a href="#tools" onclick="toggleMobileNav()" class="block px-4 py-2 rounded-xl text-sm text-stone hover:bg-alabaster hover:text-teal" data-i18n="navTools">Trade Tools</a>
       <a href="#compliance" onclick="toggleMobileNav()" class="block px-4 py-2 rounded-xl text-sm text-stone hover:bg-alabaster hover:text-teal" data-i18n="navCompliance">COA &amp; Compliance</a>
       <a href="#insights" onclick="toggleMobileNav()" class="block px-4 py-2 rounded-xl text-sm text-stone hover:bg-alabaster hover:text-teal" data-i18n="navInsights">Market Insights</a>
@@ -260,23 +311,23 @@
         <div class="lg:col-span-7">
           <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-silk border border-champagne/40 mb-6">
             <span class="w-1.5 h-1.5 rounded-full bg-teal"></span>
-            <span class="text-[11px] font-medium uppercase tracking-[0.18em] text-champagne" data-i18n="heroEyebrow">ISLAMIC REPUBLIC OF IRAN • GLOBAL ENERGY EXPORT</span>
+            <span class="text-[11px] font-medium uppercase tracking-[0.18em] text-champagne" data-i18n="heroEyebrow">IRANIAN COMMODITIES • INTERNATIONAL TRADE</span>
           </div>
 
           <h1 class="font-editorial text-4xl sm:text-5xl lg:text-6xl font-medium text-ink leading-[1.12] tracking-tight mb-6" data-i18n="heroHeadline">
-            Refined Persian Energy &amp; Petrochemical Commerce.
+            An Iranian Trading House. Connected to Global Markets.
           </h1>
 
           <p class="text-base sm:text-lg text-stone leading-relaxed max-w-2xl mb-8 font-light" data-i18n="heroDesc">
-            Arvan Energy Parseh bridges Iran’s premier petrochemical complexes and natural gas reserves with international industrial buyers—delivering prime polymers, granular sulfur, urea N46, bitumen, LPG, and LNG with institutional precision.
+            Arvan Energy Parseh is an Iranian commodity trading house connecting established producers and industrial buyers across international markets. Our portfolio spans petrochemicals, polymers, granular sulfur, urea N46, bitumen and energy products, supported by structured procurement, documentation and export coordination.
           </p>
 
           <div class="flex flex-wrap items-center gap-3.5 mb-10">
             <a href="#loi-builder" class="px-7 py-3.5 rounded-xl bg-teal hover:bg-tealDark text-silk text-sm font-medium tracking-wide transition shadow-sm" data-i18n="heroCtaPrimary">
               Draft Instant LOI
             </a>
-            <a href="#hormuz-3d" class="px-7 py-3.5 rounded-xl bg-silk hover:bg-limestone border border-hairline hover:border-champagne text-ink text-sm font-medium tracking-wide transition" data-i18n="heroCtaSecondary">
-              Explore 3D Export Routes
+            <a href="#global-export-routes" class="px-7 py-3.5 rounded-xl bg-silk hover:bg-limestone border border-hairline hover:border-champagne text-ink text-sm font-medium tracking-wide transition" data-i18n="heroCtaSecondary">
+              Explore Global Export Network
             </a>
           </div>
 
@@ -287,7 +338,7 @@
             </div>
             <div>
               <div class="font-editorial text-3xl sm:text-4xl font-semibold text-ink">03</div>
-              <div class="text-xs text-stone mt-1" data-i18n="metric2">Persian Gulf Hubs</div>
+              <div class="text-xs text-stone mt-1" data-i18n="metric2">Regional Supply Hubs</div>
             </div>
             <div>
               <div class="font-editorial text-3xl sm:text-4xl font-semibold text-ink">FOB<span class="text-champagne font-light">/</span>CIF</div>
@@ -314,22 +365,22 @@
     </div>
   </section>
 
-  <!-- ==================== 4. REAL-LIFE 3D SATELLITE STRAIT OF HORMUZ & EXPORT ROUTES ==================== -->
-  <section id="hormuz-3d" class="py-20 sm:py-24 bg-silk border-b border-hairline">
+  <!-- ==================== 4. REAL-LIFE 3D SATELLITE GLOBAL EXPORT NETWORK ==================== -->
+  <section id="global-export-routes" class="py-20 sm:py-24 bg-silk border-b border-hairline">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
         <div class="max-w-2xl">
-          <div class="text-[11px] font-semibold uppercase tracking-[0.2em] text-champagne mb-2" data-i18n="sec3dEyebrow">LIVE SATELLITE MARITIME CORRIDORS</div>
-          <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-ink" data-i18n="sec3dTitle">Strait of Hormuz &amp; Global Export Lanes</h2>
+          <div class="text-[11px] font-semibold uppercase tracking-[0.2em] text-champagne mb-2" data-i18n="sec3dEyebrow">GLOBAL MARITIME & LOGISTICS NETWORK</div>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-ink" data-i18n="sec3dTitle">Iranian Export Gateways &amp; Global Trade Routes</h2>
           <p class="text-sm sm:text-base text-stone mt-2 font-light" data-i18n="sec3dSub">
-            Interactive 3D satellite visualization of vessels departing Bandar Abbas, Assaluyeh, and Bandar Imam through the Strait of Hormuz toward global industrial hubs.
+            Explore key Iranian loading terminals and representative maritime corridors connecting regional supply origins with major industrial destinations worldwide.
           </p>
         </div>
 
         <!-- Camera Quick Controls -->
         <div class="flex flex-wrap gap-2">
-          <button onclick="focusGlobe('hormuz')" class="px-4 py-2 rounded-xl bg-teal text-silk text-xs font-medium hover:bg-tealDark transition">
-            <i class="fa-solid fa-crosshairs mr-1.5"></i>Strait of Hormuz
+          <button onclick="focusGlobe('regional')" class="px-4 py-2 rounded-xl bg-teal text-silk text-xs font-medium hover:bg-tealDark transition">
+            <i class="fa-solid fa-crosshairs mr-1.5"></i>Regional Gateway
           </button>
           <button onclick="focusGlobe('global')" class="px-4 py-2 rounded-xl bg-alabaster border border-hairline text-ink text-xs font-medium hover:border-champagne transition">
             <i class="fa-solid fa-earth-asia mr-1.5 text-champagne"></i>Global Export Lanes
@@ -380,7 +431,7 @@
               </div>
               <div class="pt-2 border-t border-hairline">
                 <div class="text-[10px] uppercase tracking-wider text-muted">Primary Origin Corridor</div>
-                <div id="rtOrigin" class="text-xs font-medium text-champagne mt-0.5">Bandar Abbas (IRBND) → Strait of Hormuz</div>
+                <div id="rtOrigin" class="text-xs font-medium text-champagne mt-0.5">Bandar Abbas (IRBND) → Regional Gateway</div>
               </div>
             </div>
           </div>
@@ -407,7 +458,7 @@
           <div class="p-4">
             <div class="text-[10px] uppercase tracking-widest text-teal font-semibold">UN/LOCODE: IRBND · -15.0m Draft</div>
             <div class="font-editorial text-xl font-medium text-ink mt-0.5">Bandar Abbas (Shahid Rajaee)</div>
-            <p class="text-xs text-stone font-light mt-1">Flagship container, bitumen drum &amp; bulk sulfur hub at the Strait of Hormuz.</p>
+            <p class="text-xs text-stone font-light mt-1">Flagship container, bitumen drum &amp; bulk sulfur hub at the Regional Gateway.</p>
           </div>
         </div>
 
@@ -1108,16 +1159,16 @@
     const translations = {
       en: {
         dir: 'ltr', brandName: 'ARVAN ENERGY PARSEH', brandSub: 'آروان انرژی پارسه',
-        navCommodities: 'Commodities', navRoutes: '3D Hormuz Routes', navTools: 'Trade Tools',
+        navCommodities: 'Commodities', navRoutes: 'Global Export Routes', navTools: 'Trade Tools',
         navCompliance: 'COA & Compliance', navInsights: 'Market Insights', navLoi: 'LOI Builder',
         btnFocus: 'Focus', btnProfile: 'Profile PDF', btnBrief: 'Brief',
-        heroEyebrow: 'ISLAMIC REPUBLIC OF IRAN • GLOBAL ENERGY EXPORT',
+        heroEyebrow: 'IRANIAN COMMODITIES • INTERNATIONAL TRADE',
         heroHeadline: 'Refined Persian Energy & Petrochemical Commerce.',
-        heroDesc: 'Arvan Energy Parseh bridges Iran’s premier petrochemical complexes and natural gas reserves with international industrial buyers—delivering prime polymers, granular sulfur, urea N46, bitumen, LPG, and LNG with institutional precision.',
-        heroCtaPrimary: 'Draft Instant LOI', heroCtaSecondary: 'Explore 3D Export Routes',
-        metric1: 'Core Commodities', metric2: 'Persian Gulf Hubs', metric3: 'Global Maritime Reach',
-        sec3dEyebrow: 'LIVE SATELLITE MARITIME CORRIDORS', sec3dTitle: 'Strait of Hormuz & Global Export Lanes',
-        sec3dSub: 'Interactive 3D satellite visualization of vessels departing Bandar Abbas, Assaluyeh, and Bandar Imam through the Strait of Hormuz toward global industrial hubs.',
+        heroDesc: 'Arvan Energy Parseh is an Iranian commodity trading house connecting established producers and industrial buyers across international markets. Our portfolio spans petrochemicals, polymers, granular sulfur, urea N46, bitumen and energy products, supported by structured procurement, documentation and export coordination.',
+        heroCtaPrimary: 'Draft Instant LOI', heroCtaSecondary: 'Explore Global Export Network',
+        metric1: 'Core Commodities', metric2: 'Regional Supply Hubs', metric3: 'Global Maritime Reach',
+        sec3dEyebrow: 'GLOBAL MARITIME & LOGISTICS NETWORK', sec3dTitle: 'Regional Gateway & Global Export Lanes',
+        sec3dSub: 'Explore key Iranian loading terminals and representative maritime corridors connecting regional supply origins with major industrial destinations worldwide.',
         secCommEyebrow: 'EXPORT PORTFOLIO', secCommTitle: 'Core Commodities Portfolio',
         secCommSub: 'Inspect full technical dossiers, bundle multiple products into your Cargo Brief, or tick 2–3 commodities to compare specifications side by side.',
         catAll: 'All', catPetro: 'Petrochemicals', catFert: 'Fertilizers & Minerals', catHydro: 'Hydrocarbons & Gas',
@@ -1126,16 +1177,16 @@
       },
       fa: {
         dir: 'rtl', brandName: 'آروان انرژی پارسه', brandSub: 'ARVAN ENERGY PARSEH',
-        navCommodities: 'محصولات', navRoutes: 'مسیرهای سه‌بعدی هرمز', navTools: 'ابزارهای بازرگانی',
+        navCommodities: 'محصولات', navRoutes: 'مسیرهای صادرات جهانی', navTools: 'ابزارهای بازرگانی',
         navCompliance: 'گواهی آنالیز و گمرک', navInsights: 'تحلیل بازار', navLoi: 'صدور LOI',
         btnFocus: 'حالت مطالعه', btnProfile: 'پروفایل PDF', btnBrief: 'سبد استعلام',
-        heroEyebrow: 'جمهوری اسلامی ایران • صادرات بین‌المللی انرژی',
+        heroEyebrow: 'ایران • تجارت بین‌المللی کالا و انرژی',
         heroHeadline: 'تجارت ممتاز انرژی و پتروشیمی ایران.',
         heroDesc: 'شرکت آروان انرژی پارسه پل ارتباطی مجتمع‌های برتر پتروشیمی و ذخایر گاز طبیعی ایران با خریداران صنعتی جهان است؛ تأمین پلیمرها، گوگرد گرانول، اوره N46، قیر، LPG و LNG با دقت سازمانی.',
         heroCtaPrimary: 'تنظیم فوری LOI', heroCtaSecondary: 'مشاهده مسیرهای سه‌بعدی',
         metric1: 'محصول کلیدی', metric2: 'بندر راهبردی خلیج فارس', metric3: 'دسترسی دریایی جهانی',
-        sec3dEyebrow: 'کریدورهای دریایی ماهواره‌ای', sec3dTitle: 'تنگه هرمز و مسیرهای صادرات جهانی',
-        sec3dSub: 'شبیه‌سازی ماهواره‌ای سه‌بعدی حرکت کشتی‌ها از بندرعباس، عسلویه و بندر امام از تنگه هرمز به بنادر صنعتی جهان.',
+        sec3dEyebrow: 'کریدورهای دریایی ماهواره‌ای', sec3dTitle: 'درگاه‌های صادراتی ایران و مسیرهای تجارت جهانی',
+        sec3dSub: 'نمای سه‌بعدی پایانه‌های اصلی بارگیری ایران و مسیرهای دریایی به مراکز صنعتی و تجاری جهان.',
         secCommEyebrow: 'سبد صادراتی', secCommTitle: 'مجموعه محصولات اصلی',
         secCommSub: 'پرونده فنی هر محصول را بررسی کنید، به سبد استعلام اضافه نمایید یا ۲ تا ۳ محصول را کنار هم مقایسه کنید.',
         catAll: 'همه', catPetro: 'پتروشیمی', catFert: 'کود و مواد معدنی', catHydro: 'هیدروکربن و گاز',
@@ -1144,7 +1195,7 @@
       },
       ar: {
         dir: 'rtl', brandName: 'آروان للطاقة بارسه', brandSub: 'ARVAN ENERGY PARSEH',
-        navCommodities: 'المنتجات', navRoutes: 'مسارات هرمز ثلاثية الأبعاد', navTools: 'أدوات التجارة',
+        navCommodities: 'المنتجات', navRoutes: 'مسارات التصدير العالمية', navTools: 'أدوات التجارة',
         navCompliance: 'شهادات التحليل والجمارك', navInsights: 'رؤى السوق', navLoi: 'منشئ LOI',
         btnFocus: 'تركيز', btnProfile: 'ملف PDF', btnBrief: 'السلة',
         heroEyebrow: 'إيران • تصدير الطاقة والبتروكيماويات عالمياً',
@@ -1152,8 +1203,8 @@
         heroDesc: 'تربط آروان للطاقة بارسه أبرز مجمعات البتروكيماويات الإيرانية بالمشترين الصناعيين عالمياً لتوريد البوليمرات والكبريت واليوريا والبيتومين وLPG وLNG.',
         heroCtaPrimary: 'إنشاء خطاب نوايا LOI', heroCtaSecondary: 'استكشف المسارات البحرية',
         metric1: 'سلع أساسية', metric2: 'موانئ الخليج الفارسي', metric3: 'تغطية بحرية عالمية',
-        sec3dEyebrow: 'الممرات البحرية عبر الأقمار الصناعية', sec3dTitle: 'مضيق هرمز ومسارات التصدير العالمية',
-        sec3dSub: 'تصور ثلاثي الأبعاد للسفن المغادرة من بندر عباس وعسلوية وبندر إمام عبر مضيق هرمز نحو الموانئ العالمية.',
+        sec3dEyebrow: 'الممرات البحرية عبر الأقمار الصناعية', sec3dTitle: 'بوابات التصدير الإيرانية ومسارات التجارة العالمية',
+        sec3dSub: 'عرض تفاعلي للموانئ الإيرانية الرئيسية ومسارات الشحن التي تربطها بالأسواق والمراكز الصناعية العالمية.',
         secCommEyebrow: 'محفظة التصدير', secCommTitle: 'محفظة السلع الأساسية',
         secCommSub: 'استعرض الملفات الفنية أو أضف المنتجات إلى سلة الاستفسار أو قارن المواصفات جنباً إلى جنب.',
         catAll: 'الكل', catPetro: 'البتروكيماويات', catFert: 'الأسمدة والمعادن', catHydro: 'الهيدروكربونات والغاز',
@@ -1162,7 +1213,7 @@
       },
       zh: {
         dir: 'ltr', brandName: '阿尔万能源帕尔塞', brandSub: 'ARVAN ENERGY PARSEH',
-        navCommodities: '核心产品', navRoutes: '3D霍尔木兹航线', navTools: '贸易工具',
+        navCommodities: '核心产品', navRoutes: '全球出口航线', navTools: '贸易工具',
         navCompliance: 'COA与合规', navInsights: '市场洞察', navLoi: 'LOI生成器',
         btnFocus: '专注模式', btnProfile: '公司简介PDF', btnBrief: '询价单',
         heroEyebrow: '伊朗 • 全球能源与石化出口',
@@ -1170,8 +1221,8 @@
         heroDesc: 'Arvan Energy Parseh 连接伊朗世界级石化基地与全球工业买家，精准供应聚合物、颗粒硫磺、N46尿素、沥青、LPG及LNG。',
         heroCtaPrimary: '快速生成LOI', heroCtaSecondary: '探索3D出口航线',
         metric1: '核心大宗商品', metric2: '波斯湾枢纽港', metric3: '全球海运覆盖',
-        sec3dEyebrow: '实景卫星海运走廊', sec3dTitle: '霍尔木兹海峡与全球出口航线',
-        sec3dSub: '交互式3D卫星视图，展示货轮从阿巴斯港、阿萨卢耶和伊玛目港经霍尔木兹海峡驶向全球枢纽。',
+        sec3dEyebrow: '实景卫星海运走廊', sec3dTitle: '伊朗出口门户与全球贸易航线',
+        sec3dSub: '交互式三维视图，展示伊朗主要装运港及其连接全球工业与贸易中心的海运通道。',
         secCommEyebrow: '出口产品组合', secCommTitle: '核心大宗商品目录',
         secCommSub: '查看技术档案、批量加入询价单或勾选2-3种商品进行规格对比。',
         catAll: '全部', catPetro: '石化聚合物', catFert: '化肥与矿产', catHydro: '烃类与气体',
@@ -1188,8 +1239,8 @@
         heroDesc: 'Arvan Energy Parseh связывает ведущие нефтехимические комплексы Ирана с мировыми покупателями, поставляя полимеры, серу, карбамид N46, битум, СУГ и СПГ.',
         heroCtaPrimary: 'Создать проект LOI', heroCtaSecondary: '3D Карта экспорта',
         metric1: 'Ключевых товаров', metric2: 'Порта Персидского залива', metric3: 'Глобальная логистика',
-        sec3dEyebrow: 'СПУТНИКОВЫЕ МОРСКИЕ КОРИДОРЫ', sec3dTitle: 'Ормузский пролив и маршруты экспорта',
-        sec3dSub: 'Интерактивная 3D-визуализация судов, выходящих из Бандар-Аббаса, Асалуйе и Бандар-Имама через Ормузский пролив.',
+        sec3dEyebrow: 'СПУТНИКОВЫЕ МОРСКИЕ КОРИДОРЫ', sec3dTitle: 'Иранские экспортные узлы и мировые торговые маршруты',
+        sec3dSub: 'Интерактивная карта ключевых иранских портов и морских маршрутов к международным промышленным рынкам.',
         secCommEyebrow: 'ЭКСПОРТНЫЙ ПОРТФЕЛЬ', secCommTitle: 'Портфель базовых товаров',
         secCommSub: 'Изучайте технические досье, добавляйте позиции в бриф или сравнивайте 2–3 товара.',
         catAll: 'Все', catPetro: 'Нефтехимия', catFert: 'Удобрения и минералы', catHydro: 'Углеводороды и газ',
@@ -1223,7 +1274,7 @@
     }
 
     /* =========================================================================
-       3. REAL-LIFE 3D SATELLITE GLOBE (STRAIT OF HORMUZ & EXPORT ROUTES)
+       3. REAL-LIFE 3D SATELLITE GLOBE (GLOBAL EXPORT ROUTES)
        ========================================================================= */
     const originPorts = [
       { name: 'Bandar Abbas (IRBND)', lat: 27.18, lng: 56.28, color: '#0F6E6E' },
@@ -1232,12 +1283,12 @@
     ];
 
     const destPorts = [
-      { id: 'jebel-ali', name: 'Jebel Ali, UAE', code: 'AEJEA', lat: 25.01, lng: 55.06, days: '1 – 2 Days', dist: '~145 NM', vessel: 'Regional Feeder FCL & Coastal Tanker', origin: 'Bandar Abbas (IRBND) → Strait of Hormuz' },
-      { id: 'mundra', name: 'Mundra, India', code: 'INMUN', lat: 22.74, lng: 69.70, days: '4 – 6 Days', dist: '~890 NM', vessel: 'Feeder FCL, Handymax Bulk & Bitumen Tankers', origin: 'Bandar Abbas (IRBND) → Strait of Hormuz' },
-      { id: 'shanghai', name: 'Shanghai, China', code: 'CNSHA', lat: 31.23, lng: 121.47, days: '16 – 20 Days', dist: '~5,820 NM', vessel: '40ft HC Polymer FCL, VLGC & Supramax Bulk', origin: 'Assaluyeh (IRPGU) → Strait of Hormuz' },
-      { id: 'mersin', name: 'Mersin, Turkey', code: 'TRMER', lat: 36.80, lng: 34.63, days: '14 – 18 Days', dist: '~3,650 NM', vessel: 'Mediterranean Container FCL & Chemical Tanker', origin: 'Bandar Imam (IRBKM) → Strait of Hormuz' },
-      { id: 'mombasa', name: 'Mombasa, Kenya', code: 'KEMBA', lat: -4.04, lng: 39.67, days: '9 – 12 Days', dist: '~2,480 NM', vessel: 'Bitumen Drum FCL, Jumbo Bags & Bulk Carrier', origin: 'Bandar Abbas (IRBND) → Strait of Hormuz' },
-      { id: 'novorossiysk', name: 'Novorossiysk, Russia', code: 'RUNVS', lat: 44.72, lng: 37.77, days: '17 – 22 Days', dist: '~4,410 NM', vessel: 'Black Sea FCL & Specialized Chemical Tanker', origin: 'Bandar Abbas (IRBND) → Strait of Hormuz' }
+      { id: 'jebel-ali', name: 'Jebel Ali, UAE', code: 'AEJEA', lat: 25.01, lng: 55.06, days: '1 – 2 Days', dist: '~145 NM', vessel: 'Regional Feeder FCL & Coastal Tanker', origin: 'Bandar Abbas (IRBND) → Regional Gateway' },
+      { id: 'mundra', name: 'Mundra, India', code: 'INMUN', lat: 22.74, lng: 69.70, days: '4 – 6 Days', dist: '~890 NM', vessel: 'Feeder FCL, Handymax Bulk & Bitumen Tankers', origin: 'Bandar Abbas (IRBND) → Regional Gateway' },
+      { id: 'shanghai', name: 'Shanghai, China', code: 'CNSHA', lat: 31.23, lng: 121.47, days: '16 – 20 Days', dist: '~5,820 NM', vessel: '40ft HC Polymer FCL, VLGC & Supramax Bulk', origin: 'Assaluyeh (IRPGU) → Regional Gateway' },
+      { id: 'mersin', name: 'Mersin, Turkey', code: 'TRMER', lat: 36.80, lng: 34.63, days: '14 – 18 Days', dist: '~3,650 NM', vessel: 'Mediterranean Container FCL & Chemical Tanker', origin: 'Bandar Imam (IRBKM) → Regional Gateway' },
+      { id: 'mombasa', name: 'Mombasa, Kenya', code: 'KEMBA', lat: -4.04, lng: 39.67, days: '9 – 12 Days', dist: '~2,480 NM', vessel: 'Bitumen Drum FCL, Jumbo Bags & Bulk Carrier', origin: 'Bandar Abbas (IRBND) → Regional Gateway' },
+      { id: 'novorossiysk', name: 'Novorossiysk, Russia', code: 'RUNVS', lat: 44.72, lng: 37.77, days: '17 – 22 Days', dist: '~4,410 NM', vessel: 'Black Sea FCL & Specialized Chemical Tanker', origin: 'Bandar Abbas (IRBND) → Regional Gateway' }
     ];
 
     let globeInstance = null;
@@ -1310,7 +1361,7 @@
 
     function focusGlobe(mode) {
       if (!globeInstance) return;
-      if (mode === 'hormuz' || mode === 'reset') {
+      if (mode === 'regional' || mode === 'reset') {
         globeInstance.pointOfView({ lat: 26.5, lng: 56.2, altitude: 0.55 }, 1000);
       } else if (mode === 'global') {
         globeInstance.pointOfView({ lat: 24.0, lng: 65.0, altitude: 1.85 }, 1100);
@@ -1960,7 +2011,8 @@
     function printLoiDraft() {
       const content = document.getElementById('loiOutputText').textContent;
       const w = window.open('', '_blank', 'width=820,height=900');
-      w.document.write(`<html><head><title>Arvan Energy Parseh — LOI</title><style>body{font-family:Georgia,serif;padding:48px;color:#1A1D20;background:#fff;}pre{font-family:monospace;white-space:pre-wrap;font-size:13px;line-height:1.7;border:1px solid #E6E0D6;padding:28px;border-radius:10px;}</style></head><body><div style="display:flex;align-items:center;gap:14px;border-bottom:2px solid #B08D57;padding-bottom:16px;margin-bottom:24px;"><img src="arvan.jpg" style="height:48px;" onerror="this.style.display='none'"/><div><div style="font-size:20px;font-weight:bold;letter-spacing:2px;">ARVAN ENERGY PARSEH</div><div style="font-size:12px;color:#B08D57;">آروان انرژی پارسه · Islamic Republic of Iran</div></div></div><pre>${content}</pre></body></html>`);
+      w.document.write(`<html><head><title>Arvan Energy Parseh — LOI</title><style>body{font-family:Georgia,serif;padding:48px;color:#1A1D20;background:#fff;}pre{font-family:monospace;white-space:pre-wrap;font-size:13px;line-height:1.7;border:1px solid #E6E0D6;padding:28px;border-radius:10px;}</style>
+</head><body><div style="display:flex;align-items:center;gap:14px;border-bottom:2px solid #B08D57;padding-bottom:16px;margin-bottom:24px;"><img src="arvan.jpg" style="height:48px;" onerror="this.style.display='none'"/><div><div style="font-size:20px;font-weight:bold;letter-spacing:2px;">ARVAN ENERGY PARSEH</div><div style="font-size:12px;color:#B08D57;">آروان انرژی پارسه · Iran</div></div></div><pre>${content}</pre></body></html>`);
       w.document.close();
       w.print();
     }
@@ -1969,7 +2021,8 @@
       if (!activeDossier) return;
       const c = activeDossier;
       const w = window.open('', '_blank', 'width=820,height=900');
-      w.document.write(`<html><head><title>${c.name} — Technical Spec Sheet</title><style>body{font-family:sans-serif;padding:44px;color:#1A1D20;}table{width:100%;border-collapse:collapse;margin-top:20px;}td{padding:12px;border:1px solid #E6E0D6;font-size:13px;}td:first-child{font-weight:600;background:#FAF8F5;width:32%;}</style></head><body><div style="display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #B08D57;padding-bottom:14px;"><div style="display:flex;align-items:center;gap:12px;"><img src="arvan.jpg" style="height:44px;" onerror="this.style.display='none'"/><div><div style="font-family:Georgia,serif;font-size:20px;font-weight:bold;">ARVAN ENERGY PARSEH</div><div style="font-size:11px;color:#B08D57;">TECHNICAL SPECIFICATION DOSSIER</div></div></div><div style="font-size:11px;color:#525860;">HS Code: ${c.hs}</div></div><h1 style="font-family:Georgia,serif;margin-top:26px;">${c.name}</h1><p style="color:#525860;font-size:14px;">${c.highlight}</p><table><tr><td>Specifications</td><td>${c.spec}</td></tr><tr><td>Thermal Point</td><td>${c.thermal}</td></tr><tr><td>IMO / Compliance</td><td>${c.imo}</td></tr><tr><td>Packaging Options</td><td>${c.pkg}</td></tr><tr><td>Loading Terminals</td><td>${c.ports}</td></tr><tr><td>Required Documents</td><td>${c.docs}</td></tr></table></body></html>`);
+      w.document.write(`<html><head><title>${c.name} — Technical Spec Sheet</title><style>body{font-family:sans-serif;padding:44px;color:#1A1D20;}table{width:100%;border-collapse:collapse;margin-top:20px;}td{padding:12px;border:1px solid #E6E0D6;font-size:13px;}td:first-child{font-weight:600;background:#FAF8F5;width:32%;}</style>
+</head><body><div style="display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #B08D57;padding-bottom:14px;"><div style="display:flex;align-items:center;gap:12px;"><img src="arvan.jpg" style="height:44px;" onerror="this.style.display='none'"/><div><div style="font-family:Georgia,serif;font-size:20px;font-weight:bold;">ARVAN ENERGY PARSEH</div><div style="font-size:11px;color:#B08D57;">TECHNICAL SPECIFICATION DOSSIER</div></div></div><div style="font-size:11px;color:#525860;">HS Code: ${c.hs}</div></div><h1 style="font-family:Georgia,serif;margin-top:26px;">${c.name}</h1><p style="color:#525860;font-size:14px;">${c.highlight}</p><table><tr><td>Specifications</td><td>${c.spec}</td></tr><tr><td>Thermal Point</td><td>${c.thermal}</td></tr><tr><td>IMO / Compliance</td><td>${c.imo}</td></tr><tr><td>Packaging Options</td><td>${c.pkg}</td></tr><tr><td>Loading Terminals</td><td>${c.ports}</td></tr><tr><td>Required Documents</td><td>${c.docs}</td></tr></table></body></html>`);
       w.document.close();
       w.print();
     }
@@ -1978,7 +2031,8 @@
       const t = translations[currentLang];
       const w = window.open('', '_blank', 'width=900,height=950');
       const rows = commodities.map(c => `<tr><td style="padding:8px;border:1px solid #E6E0D6;font-weight:600;">${c.name}</td><td style="padding:8px;border:1px solid #E6E0D6;">${c.hs}</td><td style="padding:8px;border:1px solid #E6E0D6;">${c.pkg}</td><td style="padding:8px;border:1px solid #E6E0D6;">${c.ports}</td></tr>`).join('');
-      w.document.write(`<html dir="${t.dir}"><head><title>${t.brandName} — Company Profile</title><style>body{font-family:sans-serif;padding:44px;color:#1A1D20;}table{width:100%;border-collapse:collapse;font-size:12px;margin-top:16px;}th{background:#FAF8F5;padding:9px;border:1px solid #E6E0D6;text-align:left;}</style></head><body><div style="display:flex;align-items:center;gap:14px;border-bottom:2px solid #B08D57;padding-bottom:16px;"><img src="arvan.jpg" style="height:50px;" onerror="this.style.display='none'"/><div><div style="font-family:Georgia,serif;font-size:24px;font-weight:bold;">${t.brandName}</div><div style="font-size:12px;color:#B08D57;">${t.brandSub} · Islamic Republic of Iran</div></div></div><h2 style="font-family:Georgia,serif;margin-top:24px;">${t.heroHeadline}</h2><p style="font-size:13px;color:#525860;line-height:1.6;">${t.heroDesc}</p><h3 style="font-family:Georgia,serif;margin-top:24px;">Export Product Matrix</h3><table><thead><tr><th>Commodity</th><th>HS Code</th><th>Packaging</th><th>Loading Ports</th></tr></thead><tbody>${rows}</tbody></table><p style="margin-top:28px;font-size:11px;color:#848B94;">Export Desk: exports@arvanenergyparseh.ir · Terminals: Bandar Abbas (IRBND), Assaluyeh (IRPGU), Bandar Imam (IRBKM)</p></body></html>`);
+      w.document.write(`<html dir="${t.dir}"><head><title>${t.brandName} — Company Profile</title><style>body{font-family:sans-serif;padding:44px;color:#1A1D20;}table{width:100%;border-collapse:collapse;font-size:12px;margin-top:16px;}th{background:#FAF8F5;padding:9px;border:1px solid #E6E0D6;text-align:left;}</style>
+</head><body><div style="display:flex;align-items:center;gap:14px;border-bottom:2px solid #B08D57;padding-bottom:16px;"><img src="arvan.jpg" style="height:50px;" onerror="this.style.display='none'"/><div><div style="font-family:Georgia,serif;font-size:24px;font-weight:bold;">${t.brandName}</div><div style="font-size:12px;color:#B08D57;">${t.brandSub} · International Commodities & Energy Trading</div></div></div><h2 style="font-family:Georgia,serif;margin-top:24px;">${t.heroHeadline}</h2><p style="font-size:13px;color:#525860;line-height:1.6;">${t.heroDesc}</p><h3 style="font-family:Georgia,serif;margin-top:24px;">Export Product Matrix</h3><table><thead><tr><th>Commodity</th><th>HS Code</th><th>Packaging</th><th>Loading Ports</th></tr></thead><tbody>${rows}</tbody></table><p style="margin-top:28px;font-size:11px;color:#848B94;">Export Desk: exports@arvanenergyparseh.ir · Terminals: Bandar Abbas (IRBND), Assaluyeh (IRPGU), Bandar Imam (IRBKM)</p></body></html>`);
       w.document.close();
       w.print();
     }
